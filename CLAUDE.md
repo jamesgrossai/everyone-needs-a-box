@@ -59,6 +59,8 @@ customer, pay a bill, change a deal stage, promise a date. -->
 | Finding something from an old session | `docs/session-search.md` | `tools/session_search.py` |
 | Backups | `docs/backups.md` | `tools/backup.sh`, nightly |
 | The first workflow | `workflows/first-workflow/README.md` | not built yet |
+| Who can log in, and removing them | `docs/access.md` | fill in at handoff |
+| Tests before any write access | `docs/tests.md` | run per workflow |
 
 ## Memory
 
