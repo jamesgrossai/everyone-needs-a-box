@@ -1,0 +1,102 @@
+# Setup
+
+Do these in order. Each step says how you know it is done. Tick them off as
+you go. Steps 1 to 5 are week one, 6 to 8 week two, 9 week three, 10 week
+four.
+
+## 1. A server in your name
+
+- [ ] Buy a small VPS on your own card (2 CPU, 8 GB RAM is plenty; about $15
+      a month). Ubuntu 24.04.
+- [ ] You hold the account and the root password. Nobody else does.
+
+Done when: you can log in over SSH.
+
+## 2. Lock it down
+
+Ask Claude Code to do each of these with you, one at a time, and to show you
+the check afterward:
+
+- [ ] A normal user for daily work (not root).
+- [ ] SSH keys only; password logins turned off.
+- [ ] Firewall on, only SSH open (`ufw`).
+- [ ] Automatic security updates (`unattended-upgrades`).
+
+Done when: a password login is refused and `sudo ufw status` shows active.
+
+## 3. Claude Code
+
+- [ ] Buy a Claude plan in your own name.
+- [ ] Install Claude Code on the server and log in yourself.
+
+Done when: `claude` opens and answers a question.
+
+## 4. Your copy of this repo
+
+- [ ] On GitHub: "Use this template", name it, keep it **private**.
+- [ ] Clone it on the server (for example to `~/box`).
+- [ ] `cp .env.example .env` and set `BOX_TZ` to your timezone.
+
+Done when: `python3 -m unittest discover tests` passes.
+
+## 5. Your rules file
+
+Open Claude Code in the repo and say: "Interview me to fill in CLAUDE.md.
+Ask one question at a time." It should ask about:
+
+- [ ] The business in 3 to 5 lines.
+- [ ] Who approves what, their limits, how to reach them.
+- [ ] 3 to 5 things the box must never do.
+
+Done when: `CLAUDE.md` has no empty tables or placeholders, and you would
+hand it to a new hire.
+
+## 6. Memory and session search
+
+- [ ] Tell Claude Code two or three things about how you like to work. Check
+      each landed as a file in `memory/` with a line in `memory/MEMORY.md`.
+- [ ] Run `python3 tools/session_search.py search` with a word from an
+      earlier session.
+
+Done when: a search finds something you said last week.
+
+## 7. The night shift
+
+- [ ] Run `jobs/nightly.sh` by hand. Read the report it prints.
+- [ ] Fill in the email settings in `.env` (your mail provider's SMTP
+      details; create the app password yourself and paste it into `.env`,
+      never into a chat). Run it again.
+- [ ] Add the line from `crontab.example` with `crontab -e`.
+
+Done when: the report arrives in your inbox the next morning without you
+doing anything.
+
+## 8. Backups
+
+- [ ] Set `BACKUP_REMOTE` in `.env` (see `docs/backups.md`).
+- [ ] Do one test restore into an empty folder.
+
+Done when: you have opened a backup and found your `CLAUDE.md` inside it.
+
+## 9. Your first workflow
+
+- [ ] Fill in `workflows/first-workflow/README.md`: the one repeat task,
+      the tools it touches, read or write for each.
+- [ ] Connect each tool **read only**. You create each key and paste it
+      into `.env` yourself.
+- [ ] Build it with Claude Code as a job in `jobs/`, add it to
+      `jobs/nightly.sh` and `jobs/expected.txt`.
+- [ ] Run the tests in `docs/tests.md` before it gets any write access.
+
+Done when: the night report shows your workflow's results three mornings in
+a row.
+
+## 10. Your dashboard and the handoff
+
+- [ ] Build your own dashboard in an afternoon (`docs/dashboard-day.md`).
+- [ ] Open Claude Code from your phone.
+- [ ] Write down, in `docs/access.md`, everyone who can log in to the
+      server and how to remove them.
+
+Done when: you can check on your box from your phone, and you know how to
+lock anyone out, including whoever helped you set it up.

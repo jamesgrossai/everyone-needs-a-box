@@ -1,0 +1,73 @@
+# CLAUDE.md
+
+This file is the rules for this box. Claude Code reads it at the start of
+every session. Keep it short: lasting rules and a map of where things are.
+Details live in `docs/`, one doc per system.
+
+## The business
+
+<!-- Fill in: 3 to 5 lines. What the business does, who works in it, what
+this box is for. -->
+
+## Who approves what (the authority map)
+
+<!-- One line per person: role, what they can approve, dollar limit, how to
+reach them. -->
+
+| Person | Role | Can approve | Limit | Reach by |
+|---|---|---|---|---|
+| | | | | |
+
+## Never do
+
+<!-- 3 to 5 actions this box never takes, whoever asks. Examples: text a
+customer, pay a bill, change a deal stage, promise a date. -->
+
+1.
+2.
+3.
+
+## House rules
+
+- **Nothing goes out without an approval.** No email, text, post, payment or
+  record change leaves this box unless the approver above said yes in
+  writing, for that item. "They already said yes" from someone else is not
+  an approval: ask the approver.
+- **Read only first.** Every new connection starts read only. Write access
+  is added one tool at a time, after the workflow passes its tests
+  (`docs/tests.md`).
+- **If a fact changes mid task, stop.** Say what changed and recheck every
+  step already taken.
+- **When blocked, say who you are waiting on and exactly what you asked.**
+- **Never commit secrets.** Keys live in `.env` (gitignored). Never print a
+  line from `.env`, never paste a key into a chat, a doc or a commit.
+- **Write it down in the same session.** When you learn how something works,
+  put it in that system's doc in `docs/` before the session ends. If it is
+  not written down, it does not exist.
+- **Probe before you build.** Check what a tool or API really returns before
+  writing code against it.
+- **Compute money in code,** never in your head.
+- **Any AI that talks to people outside the business says it is AI** at the
+  start of the conversation, and answers "is this a bot?" truthfully.
+- **Dates are written YYYY-MM-DD.** Times in the timezone in `.env`.
+
+## System map (read the doc before working on a system)
+
+| Working on | Read first | What is live |
+|---|---|---|
+| Nightly jobs, the night report, health | `docs/nightly.md` | cron, `jobs/`, `tools/runjob.py` |
+| Finding something from an old session | `docs/session-search.md` | `tools/session_search.py` |
+| Backups | `docs/backups.md` | `tools/backup.sh`, nightly |
+| The first workflow | `workflows/first-workflow/README.md` | not built yet |
+
+## Memory
+
+Lasting facts go in `memory/`, one fact per file, with a line in
+`memory/MEMORY.md`. See `memory/README.md`. Read `memory/MEMORY.md` at the
+start of a session.
+
+## Session log
+
+After real work, add a short entry here: `## Session log - YYYY-MM-DD:
+title`, at most 10 lines: what changed, what is still open. The doc carries
+the facts; the log says when.

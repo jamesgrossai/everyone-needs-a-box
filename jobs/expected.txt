@@ -1,0 +1,4 @@
+# Jobs the health check expects, and how old (in hours) the last good run may
+# be before it counts as stale. One per line: NAME MAX_AGE_HOURS
+example 26
+backup 26

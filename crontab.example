@@ -1,0 +1,3 @@
+# Add with: crontab -e   (times are the server's clock, usually UTC)
+# The night shift at 09:00 UTC (3am Central, 10am Berlin). Change the path.
+0 9 * * * cd /home/YOU/box && mkdir -p data/logs && jobs/nightly.sh >> data/logs/nightly.log 2>&1

@@ -1,0 +1,38 @@
+# Box starter
+
+The starting point for your own AI box: a small server you own, running
+Claude Code, with your rules, your memory and one job that works every
+night.
+
+This is a template. Copy it into your own GitHub account ("Use this
+template"), keep it private, and make it yours. Nobody else can see or
+change your copy.
+
+## What is in it
+
+| File | What it is for |
+|---|---|
+| `CLAUDE.md` | Your rules file. Claude Code reads it every session: who approves what, what it never does, where things are. |
+| `memory/` | Facts your box remembers across sessions, one per file. |
+| `docs/` | One doc per system, so nothing lives only in someone's head. |
+| `tools/session_search.py` | Search every past Claude Code session: what you asked, what was answered, what was run. |
+| `jobs/nightly.sh` | The night shift: runs your jobs, then emails you a report. |
+| `tools/health_check.py` | Says which jobs ran, failed or quietly stopped. |
+| `tools/backup.sh` | Backs up the repo, your data and your session history. |
+| `workflows/first-workflow/` | Where your first real workflow is planned, tested and built. |
+
+Everything is plain Python and shell from the standard library. Nothing to
+install beyond Python 3.9+, git and Claude Code.
+
+## Start here
+
+Follow `SETUP.md` from top to bottom. It takes about a day, spread over the
+first two weeks.
+
+## The rules this box is built on
+
+1. You own it: the server, the keys, the files. Rent the model, own the box.
+2. Nothing goes out without your approval.
+3. Read only first. Write access is earned, one tool at a time.
+4. If it is not written down, it does not exist.
+5. A job that fails quietly is worse than one that fails loudly.
