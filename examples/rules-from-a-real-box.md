@@ -12,7 +12,6 @@ Copy what fits into your own `CLAUDE.md`. Leave the rest.
 | Person | Role | Can approve | Limit | Reach by |
 |---|---|---|---|---|
 | Owner | runs the business | everything | none | text or chat |
-| Spouse | partner | wording on anything public | no money | text |
 | The box | night shift | nothing; it drafts | $0 | the night report |
 
 The box has no approval power at all. It prepares, the owner decides. That
