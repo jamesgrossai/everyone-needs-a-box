@@ -13,7 +13,7 @@ change your copy.
 | File | What it is for |
 |---|---|
 | `STACK.md` | What I run, what each tool costs, and what you need on day one. Start here if you are new to this. |
-| `CLAUDE.md` | Your rules file. Claude Code reads it every session: who approves what, what it never does, where things are. |
+| `CLAUDE.md` | Your rules file. Claude Code reads it every session: who approves what, what it never does, what to do when something goes wrong, where things are. |
 | `memory/` | Facts your box remembers across sessions, one per file. |
 | `docs/` | One doc per system, so nothing lives only in someone's head. |
 | `tools/session_search.py` | Search every past Claude Code session: what you asked, what was answered, what was run. |

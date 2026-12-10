@@ -5,6 +5,11 @@ bring an update in yourself (see "Getting updates" in the README).
 
 ## 2026-12-10
 
+- "When X happens, do Y": a table in `CLAUDE.md` and in the first workflow,
+  real examples in `examples/rules-from-a-real-box.md`, and a check in
+  `docs/tests.md`.
+- The first workflow starts with an interview, and nothing is scheduled
+  until its open questions are answered.
 - Hostinger referral link in `STACK.md` and `SETUP.md`, labeled as one;
   any VPS works.
 - Step 0 in `SETUP.md` and "Take only what you need" in the README:

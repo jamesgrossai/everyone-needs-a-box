@@ -75,6 +75,8 @@ Ask one question at a time." It should ask about:
 - [ ] The business in 3 to 5 lines.
 - [ ] Who approves what, their limits, how to reach them.
 - [ ] 3 to 5 things the box must never do.
+- [ ] 3 to 5 things that go wrong, and what you do when they do ("When X
+      happens, do Y"). Start with the last time something surprised you.
 
 Done when: `CLAUDE.md` has no empty tables or placeholders, and you would
 hand it to a new hire.
@@ -110,9 +112,13 @@ Done when: you have opened a backup and found your `CLAUDE.md` inside it.
 
 - [ ] Fill in `workflows/first-workflow/README.md`: the one repeat task,
       the tools it touches, read or write for each.
+- [ ] Have Claude Code interview you about that one task before it builds
+      (the prompt is in the same file). Give it an hour. This is the long
+      interview; step 5 was the short one.
 - [ ] Connect each tool **read only**. You create each key and paste it
       into `.env` yourself.
-- [ ] Build it with Claude Code as a job in `jobs/`, add it to
+- [ ] Build it with Claude Code as a job in `jobs/` and run it by hand.
+- [ ] Answer every open question on its list. Only then add it to
       `jobs/nightly.sh` and `jobs/expected.txt`.
 - [ ] Run the tests in `docs/tests.md` before it gets any write access.
 

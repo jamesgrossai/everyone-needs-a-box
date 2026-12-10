@@ -25,6 +25,17 @@ one line removed most of the arguments about what it may do.
 4. Merge its own code changes. It opens them; the owner merges.
 5. Print a key, even part of one, even "just to check".
 
+## When X happens, do Y (theirs)
+
+| When this happens | Do this | Who decides |
+|---|---|---|
+| A vendor's number fails a sanity check | Show it as unknown, and leave it out of the math | Owner, after looking it up |
+| A letter comes back undeliverable | Mark it returned, and never print another to that address | Owner can override |
+| Someone says do not contact me | Stop every channel and mark every copy of their record | Nobody; it is final |
+| The person on the record has died | Never ask for them by name; list the living people to ask for | Owner picks who to call |
+
+Nobody thought of these up front. Each was added after it came up.
+
 ## House rules worth stealing
 
 **Check the system itself, never your own notes, before creating
