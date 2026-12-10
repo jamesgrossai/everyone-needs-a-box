@@ -12,6 +12,7 @@ change your copy.
 
 | File | What it is for |
 |---|---|
+| `STACK.md` | What I run, what each tool costs, and what you need on day one. Start here if you are new to this. |
 | `CLAUDE.md` | Your rules file. Claude Code reads it every session: who approves what, what it never does, where things are. |
 | `memory/` | Facts your box remembers across sessions, one per file. |
 | `docs/` | One doc per system, so nothing lives only in someone's head. |
@@ -26,7 +27,8 @@ install beyond Python 3.9+, git and Claude Code.
 
 ## Start here
 
-Follow `SETUP.md` from top to bottom. It takes about a day, spread over the
+New to this? Read `STACK.md` first: what a harness is and the four things
+you need. Then follow `SETUP.md` from top to bottom. It takes about a day, spread over the
 first two weeks.
 
 ## The rules this box is built on
