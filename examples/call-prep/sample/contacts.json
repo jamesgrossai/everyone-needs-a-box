@@ -1,0 +1,6 @@
+{
+  "c1": {"name": "Pat Rivera", "phone": "555-0101", "property": "12 Oak St",
+         "numbers": {"asking": 185000, "owed": 120000}},
+  "c2": {"name": "Sam Okafor", "phone": "", "property": "48 Elm Ave",
+         "numbers": {"asking": null, "owed": null}}
+}

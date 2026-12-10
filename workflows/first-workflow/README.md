@@ -20,6 +20,8 @@ One repeat task that eats time every week. Plan it here before building.
 
 ## A worked example: call prep overnight
 
+Built end to end with sample data in `examples/call-prep/`.
+
 A sales team spends 10 to 20 minutes before each call gathering the same
 things: who the person is, the last conversation, the numbers, what to say.
 The workflow does that overnight for tomorrow's calls.

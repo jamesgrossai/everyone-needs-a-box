@@ -61,6 +61,8 @@ customer, pay a bill, change a deal stage, promise a date. -->
 | The first workflow | `workflows/first-workflow/README.md` | not built yet |
 | Who can log in, and removing them | `docs/access.md` | fill in at handoff |
 | Tests before any write access | `docs/tests.md` | run per workflow |
+| Rules and lessons from a real box | `examples/rules-from-a-real-box.md`, `examples/lessons.md` | examples, copy what fits |
+| A worked nightly job (call prep) | `examples/call-prep/README.md` | runs on sample data |
 
 ## Memory
 

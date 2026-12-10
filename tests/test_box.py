@@ -79,6 +79,16 @@ class BoxTests(unittest.TestCase):
         self.assertIn("Nothing needs you", rep.stdout)
         self.assertEqual(run(["tools/health_check.py"], self.root).returncode, 0)
 
+    def test_call_prep_example_catches_missing_contact(self):
+        r = run(["examples/call-prep/call_prep.py", "--date", "2027-01-12"], self.root)
+        self.assertEqual(r.returncode, 1, r.stderr)
+        self.assertIn("3 call(s) prepped", r.stdout)
+        self.assertIn("1 call(s) have no matching contact", r.stdout)
+        pages = sorted((self.root / "data" / "call-prep" / "2027-01-12").glob("*.md"))
+        self.assertEqual(len(pages), 3)
+        self.assertIn("Room $65,000", pages[0].read_text())
+        self.assertTrue(pages[2].read_text().startswith("# MISSING CONTACT"))
+
 
 if __name__ == "__main__":
     unittest.main()
