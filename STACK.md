@@ -35,7 +35,7 @@ Rent the brain, own the box.
 
 | Tool | What it does for me | Cost |
 |---|---|---|
-| **A VPS** (I use Hostinger, KVM 2) | The computer. Runs all night, so jobs happen while I sleep. 2 CPU and 8 GB is plenty. | About $15 a month on a 24 month term |
+| **A VPS** (I use Hostinger, KVM 2; [my referral link](https://www.hostinger.com?REFERRALCODE=VUKJAMESIL1F)) | The computer. Runs all night, so jobs happen while I sleep. 2 CPU and 8 GB is plenty. | About $15 a month on a 24 month term |
 | **Claude Code** | The harness. I talk to it in plain English and it builds, fixes and runs everything on the server. | Comes with a Claude plan |
 | **A Claude plan** | The model. Start on Pro; move to Max when you're in it every day. | Pro $20 a month, Max from $100 |
 | **GitHub** | Keeps every version of every file. Nothing gets lost, and every change can be undone. | Free (private repos included) |
@@ -43,6 +43,11 @@ Rent the brain, own the box.
 Plus one file that costs nothing: your **rules file** (`CLAUDE.md`). Who
 approves what, what the AI must never do, where things are. It's the most
 valuable thing on the box. This repo starts you with one.
+
+**About that link.** It's a referral link: you get a discount on your
+first purchase and I get a cut of it, at no extra cost to you. Any VPS with
+2 CPU and 8 GB of RAM running Ubuntu works the same with this repo. Use
+whichever host you like.
 
 ## How I use it every day
 

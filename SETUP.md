@@ -33,7 +33,9 @@ Done when: you have the list, and you know which steps below you can skip.
 ## 1. A server in your name
 
 - [ ] Buy a small VPS on your own card (2 CPU, 8 GB RAM is plenty; about $15
-      a month). Ubuntu 24.04.
+      a month). Ubuntu 24.04. Any host works; I use Hostinger KVM 2
+      ([referral link](https://www.hostinger.com?REFERRALCODE=VUKJAMESIL1F): a discount for you, a
+      cut for me, see `STACK.md`).
 - [ ] You hold the account and the root password. Nobody else does.
 
 Done when: you can log in over SSH.
