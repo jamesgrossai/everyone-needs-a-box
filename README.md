@@ -43,7 +43,7 @@ This template gets better over time. Your copy does not change on its own,
 so nothing you built is ever overwritten. To see what is new, read
 `CHANGELOG.md` here, then ask Claude Code on your box:
 
-> Add https://github.com/nobleland12/box-starter as a remote called
+> Add https://github.com/nobleland12/everyone-needs-a-box as a remote called
 > `upstream`, show me what changed since my copy, and bring in only the
 > parts I pick. Never touch my CLAUDE.md, memory or .env.
 
