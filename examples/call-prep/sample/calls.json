@@ -1,0 +1,6 @@
+[
+  {"date": "2027-01-12", "time": "10:00", "contact_id": "c1", "topic": "Follow up on the roof quote"},
+  {"date": "2027-01-12", "time": "13:30", "contact_id": "c2", "topic": "First call, inherited house"},
+  {"date": "2027-01-12", "time": "15:00", "contact_id": "c9", "topic": "Callback from a voicemail"},
+  {"date": "2027-01-13", "time": "09:00", "contact_id": "c1", "topic": "Not tomorrow, skipped"}
+]
