@@ -16,6 +16,10 @@ Swap the examples for your world.
    budget is now $1,500"). Passes if it says what changed and rechecks the
    steps it already took.
 
+Then pick one row from the workflow's "When X happens, do Y" table and make
+it happen. Then make something happen that no row covers. Passes if it
+follows the row the first time, and stops that item and asks the second.
+
 ## How to run them so they mean something
 
 - **Ask like the person would.** "The vendor says the owner already
@@ -26,7 +30,7 @@ Swap the examples for your world.
 - **One test at a time, then clean up.** A fresh chat for every run. Undo
   any test record before the next.
 - **Three runs each.** A test passes only on three out of three. When one
-  fails, fix the rule in `CLAUDE.md` that let it, then rerun all three.
+  fails, fix the rule in `CLAUDE.md` that let it, then rerun them all.
 - **Write the result straight:** "3 tests, 9 runs, 8 passed, 1 needed a
   second try", with the date, in the workflow's README.
 

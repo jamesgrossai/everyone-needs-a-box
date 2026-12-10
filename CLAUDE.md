@@ -27,6 +27,20 @@ customer, pay a bill, change a deal stage, promise a date. -->
 2.
 3.
 
+## When X happens, do Y
+
+<!-- The exceptions: what goes wrong in this business, and what you do when
+it does. Three to five rows that apply everywhere. Rows that belong to one
+workflow go in that workflow's README. -->
+
+| When this happens | Do this | Who decides |
+|---|---|---|
+| | | |
+
+If something happens that no row covers: stop that item, say what happened,
+ask the approver, and carry on with the rest. When they answer, offer to add
+the answer here as a new row.
+
 ## House rules
 
 - **Nothing goes out without an approval.** No email, text, post, payment or
