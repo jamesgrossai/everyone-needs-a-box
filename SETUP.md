@@ -4,6 +4,32 @@ Do these in order. Each step says how you know it is done. Tick them off as
 you go. Steps 1 to 5 are week one, 6 to 8 week two, 9 week three, 10 week
 four.
 
+## 0. Check what you already have
+
+Already using Claude Code, Codex or another AI tool? Do this first, so you
+add only what is missing instead of building a second system next to the
+first.
+
+Open your AI where you already work and paste:
+
+> Read this repo (link or folder). Then look at what I already have on
+> this machine: rules files (CLAUDE.md, AGENTS.md, any global one), memory
+> folders, saved notes, scheduled jobs, chat search. For each piece of the
+> repo, tell me: already have it, have part of it, or missing. Do not
+> install or change anything. Show me the list, and tell me where my
+> memory and rules are split across folders or apps.
+
+Then follow only the steps for what is missing. Two things people find
+here:
+
+- **Memory split across folders.** Claude Code keeps memory per project
+  folder, so a chat in one folder cannot see what another learned. Point
+  them all at one rules file and one memory folder.
+- **Two of the same thing.** If your tool already keeps memory or searches
+  old chats, keep yours and take only the rules that are new.
+
+Done when: you have the list, and you know which steps below you can skip.
+
 ## 1. A server in your name
 
 - [ ] Buy a small VPS on your own card (2 CPU, 8 GB RAM is plenty; about $15

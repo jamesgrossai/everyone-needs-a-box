@@ -5,6 +5,8 @@ bring an update in yourself (see "Getting updates" in the README).
 
 ## 2026-12-10
 
+- Step 0 in `SETUP.md` and "Take only what you need" in the README:
+  check what you already have before adding anything.
 - `STACK.md`: what I run, what it costs, what a harness is, the four
   day one things.
 - "Getting updates" section in the README and this changelog.

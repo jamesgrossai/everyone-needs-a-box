@@ -28,8 +28,16 @@ install beyond Python 3.9+, git and Claude Code.
 ## Start here
 
 New to this? Read `STACK.md` first: what a harness is and the four things
-you need. Then follow `SETUP.md` from top to bottom. It takes about a day, spread over the
+you need. Already set up? Start at step 0 of `SETUP.md`. Otherwise follow it from top to bottom. It takes about a day, spread over the
 first two weeks.
+
+## Take only what you need
+
+You may already have half of this. Claude Code keeps its own memory, the
+desktop app can search old chats, and you may have a rules file. Do not
+build a second system next to the first: step 0 of `SETUP.md` has your AI
+compare this repo with what you already run, and you add only what is
+missing.
 
 ## The rules this box is built on
 
