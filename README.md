@@ -36,3 +36,13 @@ first two weeks.
 3. Read only first. Write access is earned, one tool at a time.
 4. If it is not written down, it does not exist.
 5. A job that fails quietly is worse than one that fails loudly.
+
+## Getting updates
+
+This template gets better over time. Your copy does not change on its own,
+so nothing you built is ever overwritten. To see what is new, read
+`CHANGELOG.md` here, then ask Claude Code on your box:
+
+> Add https://github.com/nobleland12/box-starter as a remote called
+> `upstream`, show me what changed since my copy, and bring in only the
+> parts I pick. Never touch my CLAUDE.md, memory or .env.
