@@ -1,8 +1,16 @@
-# Box starter
+# Everyone Needs a Box
 
-The starting point for your own AI box: a small server you own, running
-Claude Code, with your rules, your memory and one job that works every
-night.
+**The employee handbook and the night shift schedule for your AI.**
+
+Claude Code is the worker. This repo is what you hand it on the first day:
+
+- **The handbook:** your rules, who approves what, what it never does, and
+  what it should remember.
+- **The night shift schedule:** the jobs it runs while you sleep, and the
+  report waiting for you in the morning.
+
+It all lives on a small server of your own, and it starts with one job that
+works every night.
 
 This is a template. Copy it into your own GitHub account ("Use this
 template"), keep it private, and make it yours. Nobody else can see or
