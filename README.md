@@ -46,3 +46,8 @@ so nothing you built is ever overwritten. To see what is new, read
 > Add https://github.com/nobleland12/box-starter as a remote called
 > `upstream`, show me what changed since my copy, and bring in only the
 > parts I pick. Never touch my CLAUDE.md, memory or .env.
+
+## License
+
+MIT. Use it, change it, sell what you build with it. Keep the copyright
+notice in `LICENSE`.

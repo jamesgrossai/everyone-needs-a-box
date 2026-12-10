@@ -6,6 +6,7 @@ bring an update in yourself (see "Getting updates" in the README).
 ## 2026-12-10
 
 - "Getting updates" section in the README and this changelog.
+- MIT license: use it, change it, sell it; keep the copyright notice.
 
 ## 2026-12-09: v0
 
