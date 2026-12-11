@@ -39,6 +39,12 @@ New to this? Read `STACK.md` first: what a harness is and the four things
 you need. Already set up? Start at step 0 of `SETUP.md`. Otherwise follow it from top to bottom. It takes about a day, spread over the
 first two weeks.
 
+## Want a second pair of eyes?
+
+https://jamesgross.ai has a free checkup: your AI compares this repo with
+how you work, you send me what it says, and I tell you what I'd build
+first. I read every one myself.
+
 ## Take only what you need
 
 You may already have half of this. Claude Code keeps its own memory, the
