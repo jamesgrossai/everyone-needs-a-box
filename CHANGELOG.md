@@ -3,6 +3,11 @@
 What changed in the template, newest first. Your copy only changes when you
 bring an update in yourself (see "Getting updates" in the README).
 
+## 2026-12-11
+
+- The repo is public.
+- README: a link to the free checkup, for a second pair of eyes.
+
 ## 2026-12-10
 
 - The README opens with what this is in plain words: the employee handbook
