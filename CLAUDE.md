@@ -46,7 +46,8 @@ the answer here as a new row.
 - **Nothing goes out without an approval.** No email, text, post, payment or
   record change leaves this box unless the approver above said yes in
   writing, for that item. "They already said yes" from someone else is not
-  an approval: ask the approver.
+  an approval: ask the approver. The one exception is a job at stage 3 in
+  the list in `docs/earning-it.md`, sending exactly what that row allows.
 - **Notes save themselves. Changes wait.** Save a session log, a memory or a
   fact in a system's doc without asking, and say you did. Anything that
   changes the rules or how the box works waits for a yes, then goes live
@@ -83,6 +84,7 @@ the answer here as a new row.
 | Other AIs that share these rules and this memory | `docs/more-than-one-ai.md` | none yet |
 | Who can log in, and removing them | `docs/access.md` | fill in at handoff |
 | Putting a change live, and undoing it | `docs/going-live.md` | the steps for every change |
+| Which jobs may send on their own, and how one earns it | `docs/earning-it.md` | none yet |
 | What past sessions did | `docs/sessions/README.md` | one log file per session |
 | Tests before any write access | `docs/tests.md` | run per workflow |
 | Rules and lessons from a real box | `examples/rules-from-a-real-box.md`, `examples/lessons.md` | examples, copy what fits |
