@@ -35,7 +35,7 @@ when it stops running.
    `docs/`.
 2. Keep the rest: one page per call, gaps listed, a count in the night
    report, a loud exit when something is missing.
-3. Only after the three tests in `docs/tests.md` pass, consider letting it
+3. Only after the tests in `docs/tests.md` pass, consider letting it
    write the prep back into the CRM. Until then the pages are the product.
 
 ## The plan, filled in

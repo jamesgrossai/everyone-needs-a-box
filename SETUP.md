@@ -6,7 +6,7 @@ four.
 
 ## 0. Check what you already have
 
-Already using Claude Code, Codex or another AI tool? Do this first, so you
+Already using Claude Code, Codex, Hermes or another AI tool? Do this first, so you
 add only what is missing instead of building a second system next to the
 first.
 
@@ -26,7 +26,9 @@ here:
   folder, so a chat in one folder cannot see what another learned. Point
   them all at one rules file and one memory folder.
 - **Two of the same thing.** If your tool already keeps memory or searches
-  old chats, keep yours and take only the rules that are new.
+  old chats, keep yours and take only the rules that are new. **Hermes**
+  does both already, so skip step 6 for it. `tools/session_search.py` only
+  reads Claude Code sessions anyway.
 
 Done when: you have the list, and you know which steps below you can skip.
 
@@ -103,8 +105,11 @@ doing anything.
 
 ## 8. Backups
 
-- [ ] Set `BACKUP_REMOTE` in `.env` (see `docs/backups.md`).
-- [ ] Do one test restore into an empty folder.
+- [ ] Set `BACKUP_REMOTE` and `BACKUP_PASSPHRASE` in `.env` (see
+      `docs/backups.md`).
+- [ ] Save the passphrase in your password manager too. Without it the
+      second copy cannot be opened.
+- [ ] Do one test restore of the second copy into an empty folder.
 
 Done when: you have opened a backup and found your `CLAUDE.md` inside it.
 

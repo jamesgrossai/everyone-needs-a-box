@@ -27,7 +27,12 @@ import boxenv  # noqa: E402
 import health_check  # noqa: E402
 
 
-def build(now: datetime | None = None) -> tuple[str, str]:
+def mail_settings() -> tuple[str, str, str]:
+    host, to, sender = (os.environ.get(k, "") for k in ("SMTP_HOST", "REPORT_TO", "REPORT_FROM"))
+    return host, to, sender
+
+
+def build(now: datetime | None = None, emailing: bool = False) -> tuple[str, str]:
     tz = boxenv.tz()
     now = now or datetime.now(tz)
     rows = health_check.check()
@@ -60,7 +65,11 @@ def build(now: datetime | None = None) -> tuple[str, str]:
     lines.append("JOBS")
     for r in rows:
         lines.append(f"  {r['state']:<7} {r['name']:<20} {r['detail']}")
-    lines += ["", "Written by your box. Nothing was sent to anyone but you."]
+    if emailing:
+        where = f"This report is emailed only to {os.environ.get('REPORT_TO', '')}."
+    else:
+        where = "This report was saved on the box, not emailed."
+    lines += ["", f"Written by your box. {where}"]
     subject = f"Night report {now.strftime('%Y-%m-%d')}: " + (
         f"{len(red)} need you" if red else "all good"
     )
@@ -68,7 +77,7 @@ def build(now: datetime | None = None) -> tuple[str, str]:
 
 
 def send(subject: str, body: str) -> str:
-    host, to, sender = (os.environ.get(k, "") for k in ("SMTP_HOST", "REPORT_TO", "REPORT_FROM"))
+    host, to, sender = mail_settings()
     if not (host and to and sender):
         return "not sent (email is not set up in .env)"
     msg = EmailMessage()
@@ -84,7 +93,7 @@ def send(subject: str, body: str) -> str:
 
 def main(argv: list[str]) -> int:
     boxenv.load_env()
-    subject, body = build()
+    subject, body = build(emailing="--no-send" not in argv and all(mail_settings()))
     out = boxenv.DATA / "night"
     out.mkdir(parents=True, exist_ok=True)
     path = out / f"{datetime.now(boxenv.tz()).strftime('%Y-%m-%d')}.txt"
