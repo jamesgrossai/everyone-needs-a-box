@@ -69,7 +69,7 @@ watch a meter.
 ## What I would skip at first
 
 - **A second harness or model.** Get one working job before you compare
-  tools.
+  tools. Already run several? See `docs/more-than-one-ai.md`.
 - **A local AI computer** (a big graphics card at home). The thinking
   happens in the cloud either way; a $15 server does the rest.
 - **Write access to anything.** Start read only. The box earns write

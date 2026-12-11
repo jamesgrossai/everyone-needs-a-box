@@ -38,6 +38,7 @@ below.
 | `CLAUDE.md` | Your rules file. Claude Code reads it every session: who approves what, what it never does, what to do when something goes wrong, where things are. |
 | `memory/` | Facts your box remembers across sessions, one per file. |
 | `docs/` | One doc per system, so nothing lives only in someone's head. |
+| `docs/more-than-one-ai.md` | Running several AIs on one business? How they share one memory and one set of rules. |
 | `tools/session_search.py` | Search every past Claude Code session: what you asked, what was answered, what was run. |
 | `jobs/nightly.sh` | The night shift: runs your jobs, then emails you a report. |
 | `tools/health_check.py` | Says which jobs ran, failed or quietly stopped. |
