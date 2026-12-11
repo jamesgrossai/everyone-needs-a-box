@@ -5,6 +5,8 @@ bring an update in yourself (see "Getting updates" in the README).
 
 ## 2026-12-10
 
+- The README opens with what this is in plain words: the employee handbook
+  and the night shift schedule for your AI.
 - "When X happens, do Y": a table in `CLAUDE.md` and in the first workflow,
   real examples in `examples/rules-from-a-real-box.md`, and a check in
   `docs/tests.md`.
