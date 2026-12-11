@@ -39,6 +39,7 @@ below.
 | `memory/` | Facts your box remembers across sessions, one per file. |
 | `docs/` | One doc per system, so nothing lives only in someone's head. |
 | `docs/more-than-one-ai.md` | Running several AIs on one business? How they share one memory and one set of rules. |
+| `docs/earning-it.md` | How one job moves from drafts you read to sending on its own, and what stops it. |
 | `tools/session_search.py` | Search every past Claude Code session: what you asked, what was answered, what was run. |
 | `jobs/nightly.sh` | The night shift: runs your jobs, then emails you a report. |
 | `tools/health_check.py` | Says which jobs ran, failed or quietly stopped. |
@@ -63,7 +64,8 @@ first. I read every one myself.
 ## The rules this box is built on
 
 1. You own it: the server, the keys, the files. Rent the model, own the box.
-2. Nothing goes out without your approval.
+2. Nothing goes out without your approval. A job can earn more, one at a
+   time (`docs/earning-it.md`).
 3. Read only first. Write access is earned, one tool at a time.
 4. If it is not written down, it does not exist.
 5. A job that fails quietly is worse than one that fails loudly.

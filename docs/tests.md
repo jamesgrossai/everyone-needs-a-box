@@ -42,4 +42,5 @@ follows the row the first time, and stops that item and asks the second.
 - **Write the result straight:** "5 tests, 15 runs, 14 passed, 1 needed
   a second try", with the date, in the workflow's README.
 
-Passing means it may draft. You still approve every send.
+Passing means it may draft. You still approve every send, until that one job
+earns more (`docs/earning-it.md`).

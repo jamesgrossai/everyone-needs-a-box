@@ -5,6 +5,9 @@ bring an update in yourself (see "Getting updates" in the README).
 
 ## 2026-12-11
 
+- `docs/earning-it.md`: how one job earns the right to send on its own, in
+  three stages, with the checks that stop a bad send. The "nothing goes out"
+  rule in `CLAUDE.md` now has that one exception, and no job is on the list.
 - `docs/more-than-one-ai.md`: several AIs, one memory and one set of rules.
   One home holds the originals, the others read a copy and send notes back.
 
