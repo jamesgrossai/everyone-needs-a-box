@@ -5,6 +5,9 @@ bring an update in yourself (see "Getting updates" in the README).
 
 ## 2026-12-11
 
+- `docs/more-than-one-ai.md`: several AIs, one memory and one set of rules.
+  One home holds the originals, the others read a copy and send notes back.
+
 From the first outside review, by another investor who runs several AIs:
 
 - The README starts with step 0 for anyone who already has an AI setup.

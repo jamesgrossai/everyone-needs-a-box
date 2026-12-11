@@ -80,6 +80,7 @@ the answer here as a new row.
 | Finding something from an old session | `docs/session-search.md` | `tools/session_search.py` |
 | Backups | `docs/backups.md` | `tools/backup.sh`, nightly |
 | The first workflow | `workflows/first-workflow/README.md` | not built yet |
+| Other AIs that share these rules and this memory | `docs/more-than-one-ai.md` | none yet |
 | Who can log in, and removing them | `docs/access.md` | fill in at handoff |
 | Putting a change live, and undoing it | `docs/going-live.md` | the steps for every change |
 | What past sessions did | `docs/sessions/README.md` | one log file per session |

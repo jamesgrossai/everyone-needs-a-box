@@ -29,6 +29,8 @@ here:
   old chats, keep yours and take only the rules that are new. **Hermes**
   does both already, so skip step 6 for it. `tools/session_search.py` only
   reads Claude Code sessions anyway.
+- **Several AIs, each with its own notes.** Pick one home for the rules and
+  the memory. `docs/more-than-one-ai.md` shows how.
 
 Done when: you have the list, and you know which steps below you can skip.
 
