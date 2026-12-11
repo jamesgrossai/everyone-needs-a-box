@@ -2,6 +2,7 @@
 
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -78,6 +79,64 @@ class BoxTests(unittest.TestCase):
         rep = run(["tools/night_report.py", "--no-send"], self.root, SMTP_HOST="")
         self.assertIn("Nothing needs you", rep.stdout)
         self.assertEqual(run(["tools/health_check.py"], self.root).returncode, 0)
+
+    def test_report_says_whether_it_was_emailed(self):
+        (self.root / "jobs" / "expected.txt").write_text("")
+        rep = run(["tools/night_report.py"], self.root, SMTP_HOST="", REPORT_TO="", REPORT_FROM="")
+        self.assertEqual(rep.returncode, 0, rep.stderr)
+        self.assertIn("saved on the box, not emailed", rep.stdout)
+        # Set up, but the mail server is unreachable: no real email goes out.
+        mail = {"SMTP_HOST": "127.0.0.1", "SMTP_PORT": "1", "REPORT_FROM": "box@example.com"}
+        rep = run(["tools/night_report.py"], self.root, REPORT_TO="me@example.com", **mail)
+        self.assertEqual(rep.returncode, 1)
+        self.assertIn("emailed only to me@example.com", rep.stdout)
+        self.assertIn("EMAIL FAILED", rep.stderr)
+
+    def backup(self, passphrase):
+        """Run tools/backup.sh with a stand-in rclone that copies to a folder."""
+        remote = self.root.parent / f"{self.root.name}-remote"
+        remote.mkdir(exist_ok=True)
+        self.addCleanup(shutil.rmtree, remote, True)
+        fake = self.root / "bin"
+        fake.mkdir(exist_ok=True)
+        (fake / "rclone").write_text('#!/bin/sh\ncp "$2" "$3"\n')
+        (fake / "rclone").chmod(0o755)
+        (self.root / ".env").write_text("SMTP_PASSWORD=not-a-real-key\n")
+        for i in range(5):
+            (self.root / f"note{i}.md").write_text("hello")
+        gnupg = self.root / "gnupg"
+        gnupg.mkdir(mode=0o700, exist_ok=True)
+        env = {**os.environ, "BOX_ROOT": str(self.root), "BACKUP_REMOTE": str(remote),
+               "BACKUP_PASSPHRASE": passphrase, "GNUPGHOME": str(gnupg),
+               "CLAUDE_PROJECTS_DIR": str(self.root / "none"),
+               "PATH": f"{fake}:{os.environ['PATH']}"}
+        res = subprocess.run(["bash", str(REPO / "tools" / "backup.sh")], env=env,
+                             capture_output=True, text=True)
+        return res, remote, env
+
+    def test_backup_never_leaves_unencrypted(self):
+        res, remote, _ = self.backup("")
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("BACKUP_PASSPHRASE", res.stderr)
+        self.assertEqual(list(remote.iterdir()), [])
+        self.assertEqual(len(list((self.root / "backups").glob("*.tar.gz"))), 1)
+
+    @unittest.skipUnless(shutil.which("gpg"), "gpg is not installed")
+    def test_second_copy_is_encrypted_and_restores(self):
+        res, remote, env = self.backup("correct horse")
+        self.assertEqual(res.returncode, 0, res.stderr)
+        sent = list(remote.iterdir())
+        self.assertEqual([p.suffix for p in sent], [".gpg"])
+        self.assertNotEqual(subprocess.run(["tar", "-tzf", str(sent[0])], capture_output=True).returncode, 0)
+        gpg = ["gpg", "--batch", "--quiet", "--no-symkey-cache", "--pinentry-mode", "loopback"]
+        wrong = subprocess.run([*gpg, "--passphrase", "wrong", "-d", str(sent[0])], env=env, capture_output=True)
+        self.assertNotEqual(wrong.returncode, 0)
+        tar = subprocess.run([*gpg, "--passphrase", "correct horse", "-d", str(sent[0])], env=env, capture_output=True)
+        back = self.root / "restored"
+        back.mkdir()
+        subprocess.run(["tar", "-xzf", "-", "-C", str(back)], input=tar.stdout, check=True)
+        self.assertEqual((back / ".env").read_text(), "SMTP_PASSWORD=not-a-real-key\n")
+        self.assertEqual(list((self.root / "backups").glob("*.gpg")), [])
 
     def test_call_prep_example_catches_missing_contact(self):
         r = run(["examples/call-prep/call_prep.py", "--date", "2027-01-12"], self.root)

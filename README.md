@@ -16,6 +16,20 @@ This is a template. Copy it into your own GitHub account ("Use this
 template"), keep it private, and make it yours. Nobody else can see or
 change your copy.
 
+## Already have an AI setup? Start here
+
+You may have half of this already: a rules file, a memory, chat search, a
+few jobs. Do not build a second system next to the first. Paste this into
+the AI you already use:
+
+> Read https://github.com/jamesgrossai/everyone-needs-a-box and do only
+> step 0 of SETUP.md. Compare it with what I already have. Do not install
+> or change anything. Show me what I have, what I have part of, and what is
+> missing.
+
+Then add only what is missing. Starting from nothing? Skip to "Start here"
+below.
+
 ## What is in it
 
 | File | What it is for |
@@ -27,7 +41,7 @@ change your copy.
 | `tools/session_search.py` | Search every past Claude Code session: what you asked, what was answered, what was run. |
 | `jobs/nightly.sh` | The night shift: runs your jobs, then emails you a report. |
 | `tools/health_check.py` | Says which jobs ran, failed or quietly stopped. |
-| `tools/backup.sh` | Backs up the repo, your data and your session history. |
+| `tools/backup.sh` | Backs up the repo, your data and your session history, and encrypts the copy that leaves the box. |
 | `workflows/first-workflow/` | Where your first real workflow is planned, tested and built. |
 
 Everything is plain Python and shell from the standard library. Nothing to
@@ -36,22 +50,14 @@ install beyond Python 3.9+, git and Claude Code.
 ## Start here
 
 New to this? Read `STACK.md` first: what a harness is and the four things
-you need. Already set up? Start at step 0 of `SETUP.md`. Otherwise follow it from top to bottom. It takes about a day, spread over the
-first two weeks.
+you need. Then follow `SETUP.md` from top to bottom. It takes about a day,
+spread over the first two weeks.
 
 ## Want a second pair of eyes?
 
 https://jamesgross.ai has a free checkup: your AI compares this repo with
 how you work, you send me what it says, and I tell you what I'd build
 first. I read every one myself.
-
-## Take only what you need
-
-You may already have half of this. Claude Code keeps its own memory, the
-desktop app can search old chats, and you may have a rules file. Do not
-build a second system next to the first: step 0 of `SETUP.md` has your AI
-compare this repo with what you already run, and you add only what is
-missing.
 
 ## The rules this box is built on
 

@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Back up what cannot be rebuilt: this repo (rules, memory, docs, data, .env)
 # and your Claude Code session transcripts. Keeps the last 14 archives in
-# backups/, and copies them to BACKUP_REMOTE (an rclone remote) when set.
+# backups/. When BACKUP_REMOTE (an rclone remote) is set, the new archive is
+# encrypted with BACKUP_PASSPHRASE and that locked copy is sent there. The
+# archive holds .env, so it never leaves this box unencrypted.
 #
 #   tools/backup.sh
 #
@@ -39,8 +41,23 @@ ls -1t backups/box-*.tar.gz | tail -n +15 | xargs -r rm -f
 SIZE="$(du -h "$OUT" | cut -f1)"
 echo "REPORT: backup saved, $COUNT files, $SIZE."
 if [ -n "${BACKUP_REMOTE:-}" ]; then
-  rclone copy backups "$BACKUP_REMOTE" --include "box-*.tar.gz"
-  echo "REPORT: second copy sent to the backup remote."
+  if [ -z "${BACKUP_PASSPHRASE:-}" ]; then
+    echo "second copy NOT sent: set BACKUP_PASSPHRASE in .env (docs/backups.md)" >&2
+    exit 1
+  fi
+  command -v gpg >/dev/null || { echo "second copy NOT sent: gpg is not installed" >&2; exit 1; }
+  LOCKED="$OUT.gpg"
+  trap 'rm -f "$LOCKED"' EXIT
+  GPG=(gpg --batch --yes --quiet --no-symkey-cache --pinentry-mode loopback --passphrase-fd 3)
+  "${GPG[@]}" --symmetric --cipher-algo AES256 -o "$LOCKED" "$OUT" 3<<<"$BACKUP_PASSPHRASE"
+  # Prove the locked copy opens with this passphrase before sending it.
+  LOCKED_COUNT="$("${GPG[@]}" --decrypt "$LOCKED" 3<<<"$BACKUP_PASSPHRASE" | tar -tzf - | wc -l)"
+  if [ "$LOCKED_COUNT" -ne "$COUNT" ]; then
+    echo "second copy NOT sent: the encrypted copy does not match the backup" >&2
+    exit 1
+  fi
+  rclone copy "$LOCKED" "$BACKUP_REMOTE"
+  echo "REPORT: second copy encrypted and sent to the backup remote."
 else
   echo "REPORT: no second copy (BACKUP_REMOTE is not set): this backup is on the same disk."
 fi

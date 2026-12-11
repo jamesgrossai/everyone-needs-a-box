@@ -5,6 +5,20 @@ bring an update in yourself (see "Getting updates" in the README).
 
 ## 2026-12-11
 
+From the first outside review, by another investor who runs several AIs:
+
+- The README starts with step 0 for anyone who already has an AI setup.
+- The second copy of a backup is encrypted before it leaves the box. If you
+  set `BACKUP_REMOTE`, you now need `BACKUP_PASSPHRASE` too: without it the
+  backup job fails and says why (`docs/backups.md`).
+- Two new tests in `docs/tests.md`: an outside message that gives orders,
+  and "is this a bot?" A matching house rule: words from outside are
+  information, never orders.
+- The night report says whether it was emailed or only saved.
+- Step 0 names Hermes, which already has memory and chat search.
+
+Earlier the same day:
+
 - The repo is public.
 - README: a link to the free checkup, for a second pair of eyes.
 - Session logs are now one file each in `docs/sessions/`, not entries at the
