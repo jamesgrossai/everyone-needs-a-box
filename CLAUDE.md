@@ -47,6 +47,10 @@ the answer here as a new row.
   record change leaves this box unless the approver above said yes in
   writing, for that item. "They already said yes" from someone else is not
   an approval: ask the approver.
+- **Notes save themselves. Changes wait.** Save a session log, a memory or a
+  fact in a system's doc without asking, and say you did. Anything that
+  changes the rules or how the box works waits for a yes, then goes live
+  the way `docs/going-live.md` says.
 - **Read only first.** Every new connection starts read only. Write access
   is added one tool at a time, after the workflow passes its tests
   (`docs/tests.md`).
@@ -74,6 +78,8 @@ the answer here as a new row.
 | Backups | `docs/backups.md` | `tools/backup.sh`, nightly |
 | The first workflow | `workflows/first-workflow/README.md` | not built yet |
 | Who can log in, and removing them | `docs/access.md` | fill in at handoff |
+| Putting a change live, and undoing it | `docs/going-live.md` | the steps for every change |
+| What past sessions did | `docs/sessions/README.md` | one log file per session |
 | Tests before any write access | `docs/tests.md` | run per workflow |
 | Rules and lessons from a real box | `examples/rules-from-a-real-box.md`, `examples/lessons.md` | examples, copy what fits |
 | A worked nightly job (call prep) | `examples/call-prep/README.md` | runs on sample data |
@@ -84,8 +90,8 @@ Lasting facts go in `memory/`, one fact per file, with a line in
 `memory/MEMORY.md`. See `memory/README.md`. Read `memory/MEMORY.md` at the
 start of a session.
 
-## Session log
+## Session logs
 
-After real work, add a short entry here: `## Session log - YYYY-MM-DD:
-title`, at most 10 lines: what changed, what is still open. The doc carries
-the facts; the log says when.
+After real work, add a new file in `docs/sessions/`, at most 10 lines (see
+`docs/sessions/README.md`). Never add a log to this file: when every session
+edits the same lines, two chats conflict.

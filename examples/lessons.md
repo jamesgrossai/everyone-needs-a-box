@@ -102,6 +102,16 @@ The command's own line contained X, so it stopped itself first.
 **Rule now:** a ranking says what was already done, not just what a file
 is worth. Never tried comes before tried everything.
 
+## 12. The file every change touched
+
+**What happened:** every session added its log to the bottom of the rules
+file. With two chats open, both changed the same lines, and the second one
+could not be merged. Of 200 changes checked, 163 had edited that file.
+**Cost:** conflicts to untangle by hand, and an owner tired of
+approving notes.
+**Rule now:** one log file per session. Notes save themselves; only changes
+to how the box works wait for a yes.
+
 ## Yours
 
 <!-- Date, what happened, what it cost, the rule now. -->

@@ -7,6 +7,14 @@ bring an update in yourself (see "Getting updates" in the README).
 
 - The repo is public.
 - README: a link to the free checkup, for a second pair of eyes.
+- Session logs are now one file each in `docs/sessions/`, not entries at the
+  bottom of `CLAUDE.md`. Two chats no longer edit the same lines. Already
+  have logs there? `docs/sessions/README.md` has a prompt that moves them.
+- New house rule: notes save themselves, and anything that changes how the
+  box works waits for your yes.
+- `docs/going-live.md`: test, show, yes, live, check, undo, with one prompt
+  that does it. No button needed.
+- Lesson 12 in `examples/lessons.md`: the file every change touched.
 
 ## 2026-12-10
 

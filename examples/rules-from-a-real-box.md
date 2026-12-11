@@ -22,7 +22,7 @@ one line removed most of the arguments about what it may do.
 1. Text, email, call or mail a customer. Drafts only; the owner sends.
 2. Change a record in the CRM without the owner's OK for that change.
 3. Start a paid run of any outside service the owner runs by hand.
-4. Merge its own code changes. It opens them; the owner merges.
+4. Put a code change live without the owner's yes. Notes save themselves.
 5. Print a key, even part of one, even "just to check".
 
 ## When X happens, do Y (theirs)
@@ -86,12 +86,12 @@ Hyphens inside words are fine.
 check the code. Logs rot fastest.
 
 **Write it in the doc the same day.** What a session learns goes into that
-system's doc before it ends, then a ten line log entry with the date.
+system's doc before it ends, then a ten line log in its own dated file.
 
 ## How the rules file stays small
 
 Their rules file holds only rules that apply everywhere, plus a map:
 "working on X, read doc Y first". Everything about one system lives in that
-system's doc. When the rules file passes about 400 lines, a session
-consolidates it: old logs move to an archive, lasting facts move to the
-docs.
+system's doc. Session logs are never in it: each is its own file. When the
+rules file passes about 250 lines, a session trims it and moves lasting
+facts to the docs.
