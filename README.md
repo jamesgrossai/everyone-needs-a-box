@@ -57,9 +57,15 @@ spread over the first two weeks.
 
 ## Want a second pair of eyes?
 
-https://jamesgross.ai has a free checkup: your AI compares this repo with
-how you work, you send me what it says, and I tell you what I'd build
-first. I read every one myself.
+https://jamesgross.ai/recipe/ has a free checkup prompt: your own AI
+compares this repo with how you work and writes you a short report. The
+report is yours and stays in your AI. If you want my take, you can paste
+it on that page and I'll tell you what I'd build first. I read every one
+myself.
+
+Nothing in this repo sends anything to me. The only things that leave
+your server are the night report, emailed to the address you set, and the
+locked backup, copied to the place you choose.
 
 ## The rules this box is built on
 

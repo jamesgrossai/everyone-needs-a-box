@@ -3,6 +3,12 @@
 What changed in the template, newest first. Your copy only changes when you
 bring an update in yourself (see "Getting updates" in the README).
 
+## 2026-12-12
+
+- README: the checkup report is yours and stays in your AI; sharing it is
+  optional. Says plainly that nothing in the repo sends anything to me, and
+  what does leave your server (the night report, the locked backup).
+
 ## 2026-12-11
 
 - `docs/earning-it.md`: how one job earns the right to send on its own, in
