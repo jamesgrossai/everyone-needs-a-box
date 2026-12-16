@@ -57,7 +57,8 @@ one job:
 
     Read CLAUDE.md and memory/MEMORY.md in this folder before you start, and
     follow them. You are not the home: do not change them, even where they
-    say to save something. If you learn something worth keeping, write a
+    say to save something. The one exception is the handoff page for a job
+    you were given (docs/handoff.md). If you learn something worth keeping, write a
     note in data/mailbox/inbox/ (see docs/more-than-one-ai.md).
 
 **On another machine.** Your private GitHub repo already holds the rules, the
@@ -144,6 +145,9 @@ one list, with who has it.
 **One log of drafts.** Every draft an AI writes for you gets a line: date,
 which AI, who it is for, sent or not. Before an AI calls something wrong or
 writes a second version, it checks the log.
+
+This page is about sharing what your AIs know. To pass a job that is half
+done from one to another, see `docs/handoff.md`.
 
 ## Rules that keep it true
 

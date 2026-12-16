@@ -3,6 +3,13 @@
 What changed in the template, newest first. Your copy only changes when you
 bring an update in yourself (see "Getting updates" in the README).
 
+## 2026-12-16
+
+- `docs/handoff.md`: how to pass a half finished job from one AI, or one
+  chat, to the next. One page per open job, with what was checked, what was
+  not, and what already failed. A matching house rule in `CLAUDE.md`. From
+  feedback by a software engineer who runs two AIs on the same code.
+
 ## 2026-12-12
 
 - README: the checkup report is yours and stays in your AI; sharing it is

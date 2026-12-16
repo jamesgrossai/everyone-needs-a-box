@@ -39,6 +39,7 @@ below.
 | `memory/` | Facts your box remembers across sessions, one per file. |
 | `docs/` | One doc per system, so nothing lives only in someone's head. |
 | `docs/more-than-one-ai.md` | Running several AIs on one business? How they share one memory and one set of rules. |
+| `docs/handoff.md` | Handing a half finished job from one AI, or one chat, to the next. |
 | `docs/earning-it.md` | How one job moves from drafts you read to sending on its own, and what stops it. |
 | `tools/session_search.py` | Search every past Claude Code session: what you asked, what was answered, what was run. |
 | `jobs/nightly.sh` | The night shift: runs your jobs, then emails you a report. |

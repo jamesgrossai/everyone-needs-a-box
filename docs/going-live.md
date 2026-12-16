@@ -7,7 +7,7 @@ you. It works in any chat. There is no button to build.
 
 | The change | Your yes? |
 |---|---|
-| A new session log, a fact you told it to remember, a fact in a system's doc | No. It saves these and tells you |
+| A new session log, a handoff page, a fact you told it to remember, a fact in a system's doc | No. It saves these and tells you |
 | `CLAUDE.md`, `docs/tests.md`, `docs/access.md`, `docs/earning-it.md` | Yes. These are the rules |
 | Anything that runs: `jobs/`, `tools/`, the schedule, settings, a new connection | Yes |
 | Anything that leaves the box: an email, a text, a post, a payment, a record change | Yes, every time, for that item, unless the job earned it (`docs/earning-it.md`) |
