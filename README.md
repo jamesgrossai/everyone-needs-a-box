@@ -16,6 +16,13 @@ This is a template. Copy it into your own GitHub account ("Use this
 template"), keep it private, and make it yours. Nobody else can see or
 change your copy.
 
+## Built for one owner
+
+This is set up for one person who approves everything. Have a team? Start
+with one box for one person who owns one process. Let everyone else read
+what it makes and send in notes, but keep one person approving changes.
+Keep pay, the books and HR off it.
+
 ## Already have an AI setup? Start here
 
 You may have half of this already: a rules file, a memory, chat search, a
