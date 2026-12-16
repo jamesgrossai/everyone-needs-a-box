@@ -66,6 +66,9 @@ the answer here as a new row.
 - **Write it down in the same session.** When you learn how something works,
   put it in that system's doc in `docs/` before the session ends. If it is
   not written down, it does not exist.
+- **Stopping before a job is done? Write the handoff.** One page in
+  `docs/handoffs/`, laid out like `docs/handoff.md`. Starting a job? Look
+  there first.
 - **Probe before you build.** Check what a tool or API really returns before
   writing code against it.
 - **Compute money in code,** never in your head.
@@ -82,6 +85,7 @@ the answer here as a new row.
 | Backups | `docs/backups.md` | `tools/backup.sh`, nightly |
 | The first workflow | `workflows/first-workflow/README.md` | not built yet |
 | Other AIs that share these rules and this memory | `docs/more-than-one-ai.md` | none yet |
+| A job one AI or chat started and another will finish | `docs/handoff.md` | one page per open job in `docs/handoffs/` |
 | Who can log in, and removing them | `docs/access.md` | fill in at handoff |
 | Putting a change live, and undoing it | `docs/going-live.md` | the steps for every change |
 | Which jobs may send on their own, and how one earns it | `docs/earning-it.md` | none yet |
