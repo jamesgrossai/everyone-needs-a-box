@@ -9,6 +9,8 @@ bring an update in yourself (see "Getting updates" in the README).
   chat, to the next. One page per open job, with what was checked, what was
   not, and what already failed. A matching house rule in `CLAUDE.md`. From
   feedback by a software engineer who runs two AIs on the same code.
+- README: says plainly that this is built for one owner, and where to start if
+  you have a team.
 
 ## 2026-12-12
 
