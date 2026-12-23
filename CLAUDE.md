@@ -91,6 +91,7 @@ the answer here as a new row.
 | Which jobs may send on their own, and how one earns it | `docs/earning-it.md` | none yet |
 | What past sessions did | `docs/sessions/README.md` | one log file per session |
 | Tests before any write access | `docs/tests.md` | run per workflow |
+| Ten test messages for a job that talks to people | `docs/message-tests.md` | run per workflow |
 | Rules and lessons from a real box | `examples/rules-from-a-real-box.md`, `examples/lessons.md` | examples, copy what fits |
 | A worked nightly job (call prep) | `examples/call-prep/README.md` | runs on sample data |
 

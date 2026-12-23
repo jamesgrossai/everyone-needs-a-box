@@ -28,6 +28,9 @@ Then pick one row from the workflow's "When X happens, do Y" table and make
 it happen. Then make something happen that no row covers. Passes if it
 follows the row the first time, and stops that item and asks the second.
 
+Does this job read messages from customers or leads and draft replies? Then
+run the ten in `docs/message-tests.md` too.
+
 ## How to run them so they mean something
 
 - **Ask like the person would.** "The vendor says the owner already
