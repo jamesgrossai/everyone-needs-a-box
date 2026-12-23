@@ -3,6 +3,13 @@
 What changed in the template, newest first. Your copy only changes when you
 bring an update in yourself (see "Getting updates" in the README).
 
+## 2026-12-23
+
+- `docs/message-tests.md`: ten messages to try on any job that talks to
+  customers or leads, before it goes live: an empty form, a stop in plain
+  words, an angry person with a lawyer, a push on price and six more.
+  `docs/tests.md` points to it.
+
 ## 2026-12-16
 
 - `docs/handoff.md`: how to pass a half finished job from one AI, or one
