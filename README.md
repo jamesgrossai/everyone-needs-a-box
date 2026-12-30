@@ -45,6 +45,7 @@ below.
 | `CLAUDE.md` | Your rules file. Claude Code reads it every session: who approves what, what it never does, what to do when something goes wrong, where things are. |
 | `memory/` | Facts your box remembers across sessions, one per file. |
 | `docs/` | One doc per system, so nothing lives only in someone's head. |
+| `docs/glossary.md` | What your business's own words mean, so the AI stops guessing. |
 | `docs/more-than-one-ai.md` | Running several AIs on one business? How they share one memory and one set of rules. |
 | `docs/handoff.md` | Handing a half finished job from one AI, or one chat, to the next. |
 | `docs/earning-it.md` | How one job moves from drafts you read to sending on its own, and what stops it. |
@@ -92,7 +93,7 @@ so nothing you built is ever overwritten. To see what is new, read
 
 > Add https://github.com/jamesgrossai/everyone-needs-a-box as a remote called
 > `upstream`, show me what changed since my copy, and bring in only the
-> parts I pick. Never touch my CLAUDE.md, memory or .env.
+> parts I pick. Never touch my CLAUDE.md, glossary, memory or .env.
 
 ## License
 

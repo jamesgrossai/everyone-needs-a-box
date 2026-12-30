@@ -82,8 +82,12 @@ Ask one question at a time." It should ask about:
 - [ ] 3 to 5 things that go wrong, and what you do when they do ("When X
       happens, do Y"). Start with the last time something surprised you.
 
-Done when: `CLAUDE.md` has no empty tables or placeholders, and you would
-hand it to a new hire.
+Then do the same for your words. The prompt is in `docs/glossary.md`:
+
+- [ ] About ten words your business uses that an outsider would get wrong.
+
+Done when: `CLAUDE.md` has no empty tables or placeholders, the glossary has
+your words in place of the examples, and you would hand both to a new hire.
 
 ## 6. Memory and session search
 

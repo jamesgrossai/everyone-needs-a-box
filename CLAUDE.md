@@ -69,6 +69,8 @@ the answer here as a new row.
 - **Stopping before a job is done? Write the handoff.** One page in
   `docs/handoffs/`, laid out like `docs/handoff.md`. Starting a job? Look
   there first.
+- **Use the owner's words.** What they mean is in `docs/glossary.md`. If a
+  word is new or could mean two things, ask, then add it there.
 - **Probe before you build.** Check what a tool or API really returns before
   writing code against it.
 - **Compute money in code,** never in your head.
@@ -80,6 +82,7 @@ the answer here as a new row.
 
 | Working on | Read first | What is live |
 |---|---|---|
+| Anything that uses the business's own words | `docs/glossary.md` | examples only, fill in at setup |
 | Nightly jobs, the night report, health | `docs/nightly.md` | cron, `jobs/`, `tools/runjob.py` |
 | Finding something from an old session | `docs/session-search.md` | `tools/session_search.py` |
 | Backups | `docs/backups.md` | `tools/backup.sh`, nightly |
