@@ -3,6 +3,13 @@
 What changed in the template, newest first. Your copy only changes when you
 bring an update in yourself (see "Getting updates" in the README).
 
+## 2026-12-30
+
+- `docs/glossary.md`: one page for what your business's own words mean, with a
+  prompt that has your AI interview you to fill it in. A matching house rule
+  in `CLAUDE.md` and a line in step 5 of `SETUP.md`. The idea came from a
+  video a software engineer sent me after I asked for feedback on this repo.
+
 ## 2026-12-23
 
 - `docs/message-tests.md`: ten messages to try on any job that talks to
